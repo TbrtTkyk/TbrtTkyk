@@ -26,9 +26,9 @@
   </a>-->
 </p>
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=TbrtTkyk&show_icons=true&theme=onedark)
+<!--![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=TbrtTkyk&show_icons=true&theme=onedark)-->
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=TbrtTkyk&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+<!--![![trophy](https://github-profile-trophy.vercel.app/?username=TbrtTkyk&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)-->
 
 [![](https://raw.githubusercontent.com/TbrtTkyk/TbrtTkyk/main/profile-summary-card-output/monokai/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 [![](https://raw.githubusercontent.com/TbrtTkyk/TbrtTkyk/main/profile-summary-card-output/monokai/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/TbrtTkyk/TbrtTkyk/main/profile-summary-card-output/monokai/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
